@@ -41,3 +41,16 @@ find out what the challenges are in order to develop a piece of software and fig
 - **Discarded** This stage is for stories that has been discarded. We keep a record of those just in case they 
 come back again.
 
+# Flight levels
+In order to develop the project properly, we want to make sure that people don't work in stories that are too big. 
+Big projects are best carried out by dividing them in smaller and smaller pieces so that developing a story doesn't
+become a daunting task. However, at the same time, we want to be able to see the different areas that people are 
+working on as well as seeing the project at a granular level. In order to achieve this, we use different flight
+levels. 
+
+**Flight level 1** is the granular vision of the project. This is the project seen from a developer's point of view. 
+**Flight level 2** is midrange vision. At this level you see different areas that need to be worked on such as
+user management or experiences management. 
+**Flight level 3** is a bird-like vision of the project. This level shows the big areas that need to be worked on
+such as the creation of experiences or the Itinerary system. 
+
