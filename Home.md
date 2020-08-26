@@ -1,5 +1,5 @@
-# What is Venture Destinations?
-Venture Destinations is a marketplace for people who want to participate in experiences both outdoors and indoors. 
+# What is Venture Destination?
+Venture Destination is a marketplace for people who want to participate in experiences both outdoors and indoors. 
 If you like sport, tourism or a bit of relax, Venture destinations has something for you. 
 
 # Where to go from here?
