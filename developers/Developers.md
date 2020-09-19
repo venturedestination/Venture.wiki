@@ -7,3 +7,4 @@ explains our processes and the architecture our application has. Please, check a
 more information in the topic you are interested about.
 
 - [Process](https://github.com/venturedestination/Venture/wiki/Process)
+- [Architecture](https://github.com/venturedestination/Venture/wiki/Architecture)
