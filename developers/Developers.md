@@ -8,4 +8,4 @@ more information in the topic you are interested about.
 
 - [Process](https://github.com/venturedestination/Venture/wiki/Process)
 - [Architecture](https://github.com/venturedestination/Venture/wiki/Architecture)
-- [Definition of done](https://github.com/venturedestination/Venture/wiki/Definition of done)
+- [Definition of done](https://github.com/venturedestination/Venture/wiki/Definition-of-done)
